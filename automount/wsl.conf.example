@@ -1,0 +1,4 @@
+# Invokes the existing storage-mount task whenever this distro starts.
+# Merge command into an existing [boot] section rather than duplicating it.
+[boot]
+command = /mnt/c/Windows/System32/schtasks.exe /run /tn "WSL-Mount-Storage"
